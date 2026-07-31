@@ -1,0 +1,23 @@
+{
+  "isletme": {
+    "adi": "Avukat Erhan Kılıç",
+    "unvan": "Şanlıurfa Avukatlık Bürosu",
+    "aciklama": "Boşanma, ceza, kira, gayrimenkul ve tazminat hukuku alanlarında Şanlıurfa Haliliye'de faaliyet gösteren avukatlık bürosu.",
+    "telefon": "0539 208 28 59",
+    "whatsapp": "0539 208 28 59",
+    "eposta": "info@erhankilichukuk.com",
+    "adres": "Paşabağı Mahallesi 765. Sokak, Kat:1 No:2, 63100 Haliliye/Şanlıurfa",
+    "harita_linki": "https://maps.app.goo.gl/3oz8w92Twu9U7sgQ6"
+  },
+  "analitik": {
+    "ga4_id": "G-XXXXXXXXXX",
+    "gtm_id": "GTM-XXXXXXX"
+  },
+  "hizmetler": [
+    { "baslik": "Boşanma Hukuku", "detay": "Anlaşmalı ve çekişmeli boşanma, velayet, nafaka ve mal rejimi süreçleri." },
+    { "baslik": "Ceza Hukuku", "detay": "Soruşturma ve kovuşturma aşamalarında savunma, ağır ceza ve sulh ceza davaları." },
+    { "baslik": "Kira Hukuku", "detay": "Kira tespiti, tahliye ve kiracı-kiraya veren uyuşmazlıklarının takibi." },
+    { "baslik": "Gayrimenkul Hukuku", "detay": "Tapu iptal-tescil, ortaklığın giderilmesi ve kamulaştırma davaları." },
+    { "baslik": "Tazminat Hukuku", "detay": "Maddi ve manevi tazminat, iş kazası ve trafik kazası davaları." }
+  ]
+}
